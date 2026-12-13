@@ -1,0 +1,2 @@
+# joidiekub.
+เว็บของ joidie
